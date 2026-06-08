@@ -1,0 +1,18 @@
+#two{
+    color:blue;
+    font-size: 36px;
+}
+#four{
+    background-color: hsl(120, 100%, 75%);
+    font-weight: bold;
+    font-size: 36px;
+}
+.odd{
+    background-color: hsl(342, 100%, 75%);
+    color: black;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+    font-size: 36px;
+}
+.adjust-font-size{
+    font-size: 18px;
+}
