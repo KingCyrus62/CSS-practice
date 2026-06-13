@@ -1,0 +1,8 @@
+.Avatar.Proportionate {
+  width: 300px;
+}
+
+.Avatar.Distorted {
+  height: 400px;
+  width: 200px;
+}

@@ -1,0 +1,12 @@
+.Fancy, .Inverted {
+    font-family: Helvetica, "Times New Roman", sans-serif;
+    font-size: 32px;
+}
+.Fancy {
+    color: black;
+    background-color: yellow;
+}
+.Inverted {
+    color:yellow;
+    background-color: black;
+}
