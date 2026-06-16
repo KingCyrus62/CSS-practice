@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.paragraph, .smaller{
+    color: black;
+    font-weight: 800;
+}
+.paragraph{
+    font-size: 22px;
+}
+.button{
+    background-color: white;
+    color:black;
+    font-size: 20px;
+}
+.text{
+   color:black;
+   font-weight:100;
+   font-size: 22px;
+}
+
+.smaller {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+#confirm{
+  background: green;
+  color: white;
+  font-weight: bold;
+}
+div .child {
+  color: rgb(0, 0, 0);
+  font-weight: 800;
+  font-size: 14px;
+}
